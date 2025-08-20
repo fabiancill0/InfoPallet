@@ -8,8 +8,8 @@ android {
 
     defaultConfig {
         applicationId = "com.example.infopallet"
-        minSdk = 28
-        targetSdk = 35
+        minSdk = 27
+        targetSdk = 27
         versionCode = 1
         versionName = "1.0"
 
